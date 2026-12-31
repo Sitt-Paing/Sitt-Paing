@@ -3,6 +3,7 @@
 # Sitt Paing Min Thet
 
 ### Full-Stack Developer @ [Efficient-Soft](https://github.com/Efficient-Soft) · Yangon, Myanmar
+**Focusing on System Design & AI Engineering**
 
 [![Email](https://img.shields.io/badge/sittp9288%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sittp9288@gmail.com)
 [![GitHub](https://img.shields.io/badge/Sitt--Paing-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Sitt-Paing)
@@ -25,7 +26,8 @@
 ### About Me
 
 - Building **full-stack web applications** and reusable **.NET API architectures**
-- Focused on **Clean Architecture**, **DDD**, **CQRS**, and **Vertical Slice**
+- Currently focusing on **System Design** and **AI Engineering**
+- Practicing **Clean Architecture**, **DDD**, **CQRS**, and **Vertical Slice**
 - Exploring **AI integrations** with **Model Context Protocol (MCP)** & **Groq**
 
 ---
