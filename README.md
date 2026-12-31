@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | [**InventoryManagementSystem**](https://github.com/Sitt-Paing/InventoryManagementSystem) | Inventory management system using Clean Architecture, CQRS, Vertical Slice, RabbitMQ, Redis caching, and an AI dashboard via MCP & Groq | `C#` `.NET` `Angular` `RabbitMQ` `Redis` `Docker` |
 | [**Starter_Kit**](https://github.com/Sitt-Paing/Starter_Kit) | Reusable .NET 11 API Starter Kit with Clean Architecture, DDD, Repository Pattern, Unit of Work, JWT/Refresh Tokens & Google Auth | `C#` `.NET 11` `EF Core` `SQL Server` |
-| [**ChatApp**](https://github.com/Sitt-Paing/ChatApp) | Responsive private messaging app with Realtime updates, PostgreSQL RLS, and a retained ASP.NET Core SignalR backend | `Angular 20` `PrimeNG` `Tailwind` `Supabase` `Vercel` |
+| [**ChatApp**](https://github.com/Sitt-Paing/ChatApp) | Responsive private messaging app with Realtime updates, PostgreSQL RLS, and a retained ASP.NET Core SignalR backend | `Angular 20` `PrimeNG` `Tailwind` `Supabase` |
 | [**BankLab**](https://github.com/Sitt-Paing/BankLab) | Banking domain practice project in .NET | `C#` `.NET` |
 
 ---
@@ -35,7 +35,7 @@
 ### Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,tailwind,react,postgres,redis,rabbitmq,supabase,docker,vercel,git" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,tailwind,react,postgres,redis,rabbitmq,supabase,docker,git" alt="Tech Stack" />
 </p>
 
 <p>
