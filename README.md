@@ -35,10 +35,17 @@
 ### Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,tailwind,postgres,redis,supabase,docker,git" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,tailwind,react,postgres,redis,rabbitmq,supabase,docker,vercel,git" alt="Tech Stack" />
 </p>
 
-`ASP.NET Core` · `EF Core` · `SignalR` · `RabbitMQ` · `SQL Server` · `PrimeNG` · `Tailwind CSS` · `React Native` · `MCP` · `OpenAPI / Scalar`
+<p>
+  <img src="https://img.shields.io/badge/PrimeNG-DD0031?style=flat-square&logo=angular&logoColor=white" alt="PrimeNG" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" />
+  <img src="https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="SignalR" />
+  <img src="https://img.shields.io/badge/MCP-111827?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/OpenAPI_%2F_Scalar-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="OpenAPI / Scalar" />
+</p>
 
 ---
 
